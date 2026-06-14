@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio cá nhân lưu trữ các sản phẩm và kỹ năng số môn Nhập môn Công nghệ số và Ứng dụng trí tuệ nhân tạo">
+    <title>Portfolio Cá Nhân - Góc Sáng Tạo Nhỏ</title>
+    
+    <!-- Google Fonts: Outfit (tiêu đề), Inter (nội dung), và Pacifico (phong cách viết tay) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=Pacifico&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 🧭 Minimalist Navigation Bar (Với Dropdown gợi ý nhỏ cho Các Dự án) -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-accent">✨</span> MyPortfolio
+            </a>
+            <ul class="nav-links">
+                <li><a href="#hero">Trang chủ</a></li>
+                <li class="dropdown">
+                    <a href="#projects" class="dropdown-trigger">Các Dự án <span class="arrow-down">▾</span></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#bt1"><span class="dot dot-orange"></span> Dự án 1: Ngoại vi</a></li>
+                        <li><a href="#bt2"><span class="dot dot-green"></span> Dự án 2: Tìm kiếm</a></li>
+                        <li><a href="#bt3"><span class="dot dot-blue"></span> Dự án 3: Trí tuệ AI</a></li>
+                        <li><a href="#bt4"><span class="dot dot-yellow"></span> Dự án 4: Cộng tác</a></li>
+                        <li><a href="#bt5"><span class="dot dot-purple"></span> Dự án 5: Sáng tạo</a></li>
+                        <li><a href="#bt6"><span class="dot dot-pink"></span> Dự án 6: An toàn số</a></li>
+                    </ul>
+                </li>
+                <li><a href="#reflection">Tổng kết</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 🚀 Trang Đầu / Hero Section (Có Avatar Cá Nhân Của Bạn) -->
+    <header class="hero-section" id="hero">
+        <div class="hero-grid">
+            <!-- Cột 1: Lời chào và Giới thiệu ngắn -->
+            <div class="hero-content reveal">
+                <span class="handwritten-greeting">Xin chào bạn! 👋</span>
+                <h1 class="hero-title">Tôi là <span class="highlight-text">Nguyễn Tiến Minh</span></h1>
+                <p class="hero-subtitle">Chào mừng bạn đến với góc nhỏ của tôi! Đây là trang portfolio cá nhân lưu trữ các minh chứng thực tế và kỹ năng số chuyên sâu mà tôi đã tích lũy trong môn học <strong>Nhập môn Công nghệ số và Ứng dụng trí tuệ nhân tạo</strong>.</p>
+                
+                <!-- Stats inside Hero like cute paper notes -->
+                <div class="mini-stats">
+                    <div class="stat-bubble">
+                        <span class="bubble-num" data-target="6">0</span>
+                        <span class="bubble-label">Dự án</span>
+                    </div>
+                    <div class="stat-bubble">
+                        <span class="bubble-num" data-target="15">0</span>
+                        <span class="bubble-label">Kỹ năng số</span>
+                    </div>
+                    <div class="stat-bubble">
+                        <span class="bubble-num" data-target="100">0</span>
+                        <span class="bubble-label">% Cam kết</span>
+                    </div>
+                </div>
+
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">Khám Phá Các Dự Án 📂</a>
+                    <a href="#reflection" class="btn btn-secondary">Xem Đánh Giá Bản Thân 📝</a>
+                </div>
+            </div>
+            
+            <!-- Cột 2: KHU VỰC ẢNH AVATAR CÁ NHÂN -->
+            <div class="hero-avatar-zone reveal">
+                <div class="avatar-card">
+                    <div class="avatar-circle">
+                        <!-- 🖼️ NƠI CHÈN ẢNH CHÂN DUNG CỦA BẠN -->
+                        <img class="avatar-img" src="assets/avatar.jpg" alt="Nguyễn Tiến Minh" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="avatar-placeholder" style="display: none;">
+                            <svg class="avatar-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0ZM4.501 20.118a7.5 7.5 0 0 1 14.998 0A17.933 17.933 0 0 1 12 21.75c-2.676 0-5.216-.584-7.499-1.632Z" />
+                            </svg>
+                            <span class="placeholder-note">Kéo ảnh chân dung vào đây<br><small>(assets/avatar.jpg)</small></span>
+                        </div>
+                    </div>
+                    <div class="avatar-info">
+                        <h3>Nguyễn Tiến Minh</h3>
+                        <p class="role-text">🎓 Sinh viên Trường Đại học Công nghệ, Đại học Quốc gia Hà Nội</p>
+                        <p class="sub-role">Khoa: Trí tuệ nhân tạo</p>
+                        <div class="hobby-tags">
+                            <span>🎨 Thiết kế</span>
+                            <span>📚 Đọc sách</span>
+                            <span>💻 Công nghệ</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 📖 TRANG 2: MỤC LỤC TOÀN BỘ WEBSITE -->
+    <section class="section-container" id="toc-section">
+        <div class="toc-paper reveal">
+            <div class="toc-header">
+                <span class="toc-sub">Menu Sổ tay</span>
+                <h2 class="toc-title-main">📚 Mục Lục Website Portfolio</h2>
+                <div class="divider-toc"></div>
+            </div>
+            
+            <ul class="toc-list">
+                <li class="toc-item">
+                    <a href="#hero">
+                        <span class="toc-label"><span class="toc-index">I.</span> Trang chủ & Chân dung cá nhân</span>
+                        <span class="toc-dots"></span>
+                        <span class="toc-page">Trang 01</span>
+                    </a>
+                </li>
+                <li class="toc-item">
+                    <a href="#goals">
+                        <span class="toc-label"><span class="toc-index">II.</span> Định hướng & Mục tiêu phát triển</span>
+                        <span class="toc-dots"></span>
+                        <span class="toc-page">Trang 03</span>
+                    </a>
+                </li>
+                <li class="toc-item">
+                    <a href="#bt1">
+                        <span class="toc-label"><span class="toc-index">III.</span> Dự án 1: Máy tính và thiết bị ngoại vi</span>
+                        <span class="toc-dots"></span>
+                        <span class="toc-page">Trang 05</span>
+                    </a>
+                </li>
+                <li class="toc-item">
+                    <a href="#bt2">
+                        <span class="toc-label"><span class="toc-index">IV.</span> Dự án 2: Khai thác dữ liệu và thông tin</span>
+                        <span class="toc-dots"></span>
+                        <span class="toc-page">Trang 09</span>
+                    </a>
+                </li>
+                <li class="toc-item">
+                    <a href="#bt3">
+                        <span class="toc-label"><span class="toc-index">V.</span> Dự án 3: Tổng quan về trí tuệ nhân tạo</span>
+                        <span class="toc-dots"></span>
+                        <span class="toc-page">Trang 13</span>
+                    </a>
+                </li>
+                <li class="toc-item">
+                    <a href="#bt4">
+                        <span class="toc-label"><span class="toc-index">VI.</span> Dự án 4: Giao tiếp & Cộng tác số nhóm</span>
+                        <span class="toc-dots"></span>
+                        <span class="toc-page">Trang 17</span>
+                    </a>
+                </li>
+                <li class="toc-item">
+                    <a href="#bt5">
+                        <span class="toc-label"><span class="toc-index">VII.</span> Dự án 5: Sáng tạo nội dung số Canva/CapCut</span>
+                        <span class="toc-dots"></span>
+                        <span class="toc-page">Trang 21</span>
+                    </a>
+                </li>
+                <li class="toc-item">
+                    <a href="#bt6">
+                        <span class="toc-label"><span class="toc-index">VIII.</span> Dự án 6: An toàn & Liêm chính học thuật</span>
+                        <span class="toc-dots"></span>
+                        <span class="toc-page">Trang 25</span>
+                    </a>
+                </li>
+                <li class="toc-item">
+                    <a href="#reflection">
+                        <span class="toc-label"><span class="toc-index">IX.</span> Đánh giá, tổng kết & Tự phản biện</span>
+                        <span class="toc-dots"></span>
+                        <span class="toc-page">Trang 29</span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- 🎯 Mục Tiêu & Định Hướng (About Short section) -->
+    <section class="section-container" id="goals">
+        <div class="goals-paper reveal">
+            <h2 class="paper-title">🎯 Định hướng & Mục tiêu cá nhân</h2>
+            <div class="goals-grid">
+                <div class="goal-box">
+                    <span class="goal-emoji">🚀</span>
+                    <h4>Học tập có chiến lược</h4>
+                    <p>Làm chủ các công cụ tìm kiếm dữ liệu nâng cao, làm việc nhóm đám mây, ứng dụng tư duy kỹ thuật Prompt Engineering và luôn đề cao tính liêm chính học thuật.</p>
+                </div>
+                <div class="goal-box">
+                    <span class="goal-emoji">🌱</span>
+                    <h4>Định hướng tương lai</h4>
+                    <p>Trở thành công dân số toàn diện, có năng lực tự học bền vững trước làn sóng cách mạng Trí tuệ nhân tạo (AI) và giải quyết các bài toán công nghệ thực tiễn.</p>
+                </div>
+                <div class="goal-box">
+                    <span class="goal-emoji">📦</span>
+                    <h4>Độc đáo & Đa phương tiện</h4>
+                    <p>Sản phẩm kết hợp hài hòa giữa cấu trúc khoa học của hồ sơ kỹ năng số và giao diện trang sổ tay tương tác độc đáo, tối ưu hóa trải nghiệm người dùng.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 📂 Kho Bài Tập Thực Hành (Projects Grid) -->
+    <section class="section-container" id="projects">
+        <div class="section-header reveal">
+            <span class="section-subtitle">Hồ sơ năng lực</span>
+            <h2 class="section-title">Chi Tiết Minh Chứng Các Dự Án</h2>
+            <div class="divider"></div>
+        </div>
+
+        <div class="projects-list">
+
+            <!-- 📁 Dự án 1 -->
+            <div class="project-case" id="bt1">
+                <div class="case-header reveal">
+                    <div class="case-header-left">
+                        <span class="case-icon-box">🔌</span>
+                        <div class="case-title-area">
+                            <span class="proj-badge badge-blue">Nhiệm vụ 1: Quản lý tệp và thư mục</span>
+                            <h2>Dự án 1: Máy tính và các thiết bị ngoại vi</h2>
+                        </div>
+                    </div>
+                    <div class="status-done">✓ Đã hoàn thành</div>
+                </div>
+                
+                <div class="case-body reveal">
+                    <div class="case-intro-row">
+                        <div class="case-summary-text">
+                            <p class="lead-text">Thiết lập cấu trúc thư mục học thuật có tính khoa học, quy tắc đặt tên sáng tạo và có sự hiểu biết sâu sắc về tổ chức và lưu trữ dữ liệu cá nhân.</p>
+                        </div>
+                        <div class="case-image-container">
+                            <!-- 🖼️ CHÈN ẢNH MINH CHỨNG BÀI TẬP 1 -->
+                            <div class="image-wrapper" data-src="assets/project1.png">
+                                <img class="case-img" src="assets/project1.png" alt="Minh chứng Dự án 1" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                                <div class="image-placeholder" style="display: none;">
+                                    <span class="img-note">Nhấp để xem ảnh minh chứng<br><small>(assets/project1.png)</small></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Notion-style interactive details accordion -->
+                    <div class="case-details-accordion">
+                        
+                        <details>
+                            <summary>🎯 1. Mục tiêu và ý nghĩa</summary>
+                            <div class="details-content">
+                                <p>Hiểu sâu sắc về cấu trúc phần cứng máy tính (CPU, RAM, ROM, Motherboard), cách thức bus dữ liệu vận hành. Phân loại chuẩn xác thiết bị ngoại vi và so sánh trực quan các cổng kết nối thế hệ mới (Thunderbolt 4, USB4, HDMI 2.1) về băng thông, hiệu năng và tính năng cấp nguồn Power Delivery.</p>
+                            </div>
+                        </details>
+
+                        <details>
+                            <summary>📝 2. Quy trình thực hiện & Phân tích chi tiết</summary>
+                            <div class="details-content">
+                                <p><strong>Bước 1:</strong> Khảo sát thực tế các thành phần linh kiện của một máy tính trạm làm việc chuyên dụng.</p>
+                                <p><strong>Bước 2:</strong> Vẽ sơ đồ tư duy liên kết các thành phần máy tính và các nhóm thiết bị ngoại vi. Phân tích chi tiết tại sao màn hình cảm ứng vừa là thiết bị vào (Input) vừa là thiết bị ra (Output).</p>
+                                <p><strong>Bước 3:</strong> Xây dựng bộ quy tắc đặt tên và sơ đồ cây thư mục quản lý toàn bộ tài liệu học tập của học kỳ một cách hệ thống.</p>
+                            </div>
+                        </details>
+
+                        <details>
+                            <summary>💻 3. Mô hình Cây thư mục khoa học & Quy tắc đặt tên sáng tạo</summary>
+                            <div class="details-content">
+                                <p>Để quản lý dữ liệu hiệu quả, tránh trùng lặp và thất lạc, tôi xây dựng cây thư mục theo nguyên lý phân cấp chức năng và quy tắc đặt tên **[Mã Môn Học]_[Loại Tài Liệu]_[Tên Rút Gọn]_[Phiên Bản]_[Ngày Đặt]**:</p>
+                                <pre class="code-block">
+📂 D:\CLD_HOC_TAP_2026\
+├── 📂 CLD_01_LyThuyet\
+│   ├── 📄 CNSAI_LT01_KienTrucKinhDien_v1.0_20260210.pdf
+│   └── 📄 CNSAI_LT02_ThietBiNgoaiVi_v1.1_20260215.pdf
+├── 📂 CLD_02_ThucHanh\
+│   ├── 📂 CNSAI_BT01_QuanLyThuMuc_20260220\
+│   │   ├── 📄 BT01_BaoCaoChinh_v2.0.pdf
+│   │   ├── 🖼️ BT01_SoDoTuDuyPhanCung.png
+│   │   └── 📄 BT01_PhuLucBangSoSanh.xlsx
+│   └── 📂 CNSAI_BT02_KhaiThacDuLieu_20260305\
+└── 📂 CLD_03_MinhChung\
+    └── 🖼️ MC_Portfolio_GiaoDienSo.jpg</pre>
+                                <p class="caption-text">Sơ đồ cây phân cấp khoa học giúp tốc độ truy xuất dữ liệu nhanh hơn, duy trì phiên bản (version control) thủ công cực kỳ chặt chẽ.</p>
+                            </div>
+                        </details>
+                    </div>
+
+                    <div class="project-footer">
+                        <span class="status-done">✓ Đã hoàn thành</span>
+                        <div class="footer-links">
+                            <!-- 📄 NÚT TẢI BÁO CÁO DỰ ÁN 1 -->
+                            <a href="assets/reports/du_an_1.pdf" class="btn-link download-report" download>📄 Tải báo cáo (PDF/Word)</a>
+                            <span class="link-separator">|</span>
+                            <a href="#" class="btn-link view-evidence">Xem minh chứng →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 📁 Dự án 2 -->
+            <div class="project-case" id="bt2">
+                <div class="case-header reveal">
+                    <div class="case-header-left">
+                        <span class="case-icon-box">🔍</span>
+                        <div class="case-title-area">
+                            <span class="proj-badge badge-green">Nhiệm vụ 2: Tìm kiếm & Đánh giá thông tin</span>
+                            <h2>Dự án 2: Khai thác dữ liệu và thông tin</h2>
+                        </div>
+                    </div>
+                    <div class="status-done">✓ Đã hoàn thành</div>
+                </div>
+                
+                <div class="case-body reveal">
+                    <div class="case-intro-row">
+                        <div class="case-summary-text">
+                            <p class="lead-text">Sử dụng linh hoạt trên 4 toán tử tìm kiếm nâng cao để chọn lọc dữ liệu học thuật. Áp dụng mô hình CRAAP để đánh giá nguồn tin vô cùng sắc bén.</p>
+                        </div>
+                        <div class="case-image-container">
+                            <!-- 🖼️ CHÈN ẢNH MINH CHỨNG BÀI TẬP 2 -->
+                            <div class="image-wrapper" data-src="assets/project2.png">
+                                <img class="case-img" src="assets/project2.png" alt="Minh chứng Dự án 2" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                                <div class="image-placeholder" style="display: none;">
+                                    <span class="img-note">Nhấp để xem ảnh minh chứng<br><small>(assets/project2.png)</small></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Notion-style interactive details accordion -->
+                    <div class="case-details-accordion">
+                        
+                        <details>
+                            <summary>🎯 1. Mục tiêu và ý nghĩa</summary>
+                            <div class="details-content">
+                                <p>Rèn luyện tư duy tìm kiếm chọn lọc, vượt qua rào cản nhiễu loạn thông tin trên không gian mạng. Sử dụng thành thạo và lồng ghép nhiều toán tử tìm kiếm chuyên sâu để tìm ra trực tiếp các tài liệu PDF khoa học, chính thống từ các cổng thông tin đại học.</p>
+                            </div>
+                        </details>
+
+                        <details>
+                            <summary>🔍 2. Chiến lược sử dụng cú pháp tìm kiếm linh hoạt (5 Toán tử)</summary>
+                            <div class="details-content">
+                                <p>Thay vì tìm kiếm từ khóa chung chung, tôi áp dụng cú pháp phức hợp tích hợp 5 toán tử nâng cao để lọc sạch 99% rác quảng cáo:</p>
+                                <div class="formula-box">
+                                    <code>"công nghệ số và trí tuệ nhân tạo" site:edu.vn filetype:pdf -intitle:preview -inurl:tailieu</code>
+                                </div>
+                                <ul>
+                                    <li><strong>Dấu ngoặc kép <code>""</code>:</strong> Bắt buộc Google tìm chính xác cụm từ khóa, không tách rời từ.</li>
+                                    <li><strong>Toán tử <code>site:edu.vn</code>:</strong> Giới hạn tìm kiếm duy nhất trong các website có tên miền giáo dục Việt Nam.</li>
+                                    <li><strong>Toán tử <code>filetype:pdf</code>:</strong> Lọc trực tiếp các tệp định dạng tài liệu số PDF, loại bỏ trang web tin tức.</li>
+                                    <li><strong>Toán tử trừ <code>-intitle:preview</code>:</strong> Loại bỏ các tài liệu chỉ là bản đọc thử hoặc xem trước.</li>
+                                    <li><strong>Toán tử trừ <code>-inurl:tailieu</code>:</strong> Loại bỏ các trang web chia sẻ tài liệu thương mại cần trả phí.</li>
+                                </ul>
+                            </div>
+                        </details>
+
+                        <details>
+                            <summary>📊 3. Bảng phân tích và đánh giá chất lượng nguồn tin bằng Mô hình CRAAP</summary>
+                            <div class="details-content">
+                                <p>Mọi thông tin phục vụ học tập đều được tôi sàng lọc qua 5 bộ lọc khắt khe của mô hình đánh giá CRAAP học thuật:</p>
+                                <table class="custom-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Tiêu chí CRAAP</th>
+                                            <th>Cách tôi áp dụng phân tích chuyên sâu</th>
+                                            <th>Đánh giá kết quả</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td><strong>C</strong>urrency (Tính cập nhật)</td>
+                                            <td>Kiểm tra ngày xuất bản, lịch sử chỉnh sửa tài liệu.</td>
+                                            <td>Tài liệu xuất bản trong vòng 3 năm gần nhất, đảm bảo tính thời sự.</td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>R</strong>elevance (Tính phù hợp)</td>
+                                            <td>Đối chiếu mục lục tài liệu xem có giải quyết đúng bài tập không.</td>
+                                            <td>Thông tin khớp 100% với mục tiêu nghiên cứu và đúng đối tượng sinh viên.</td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>A</strong>uthority (Thẩm quyền)</td>
+                                            <td>Xác minh thông tin tác giả, học vị, nhà xuất bản (trường ĐH lớn).</td>
+                                            <td>Được biên soạn bởi các Tiến sĩ đầu ngành, xuất bản bởi nhà xuất bản uy tín.</td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>A</strong>ccurancy (Độ chính xác)</td>
+                                            <td>Kiểm tra chéo nguồn trích dẫn của tác giả, đối chiếu dữ liệu khoa học.</td>
+                                            <td>Dữ liệu có trích dẫn khoa học minh bạch, không phát hiện lỗi logic.</td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>P</strong>urpose (Mục đích)</td>
+                                            <td>Phân tích xem thông tin có thiên kiến thương mại hay chính trị không.</td>
+                                            <td>Tài liệu phục vụ mục đích nghiên cứu phi thương mại, khách quan 100%.</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </details>
+                    </div>
+
+                    <div class="project-footer">
+                        <span class="status-done">✓ Đã hoàn thành</span>
+                        <div class="footer-links">
+                            <!-- 📄 NÚT TẢI BÁO CÁO DỰ ÁN 2 -->
+                            <a href="assets/reports/du_an_2.docx" class="btn-link download-report" download>📄 Tải báo cáo (PDF/Word)</a>
+                            <span class="link-separator">|</span>
+                            <a href="#" class="btn-link view-evidence">Xem minh chứng →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 📁 Dự án 3 -->
+            <div class="project-case" id="bt3">
+                <div class="case-header reveal">
+                    <div class="case-header-left">
+                        <span class="case-icon-box">🤖</span>
+                        <div class="case-title-area">
+                            <span class="proj-badge badge-purple">Nhiệm vụ 3: Viết Prompt hiệu quả</span>
+                            <h2>Dự án 3: Tổng quan về trí tuệ nhân tạo</h2>
+                        </div>
+                    </div>
+                    <div class="status-done">✓ Đã hoàn thành</div>
+                </div>
+                
+                <div class="case-body reveal">
+                    <div class="case-intro-row">
+                        <div class="case-summary-text">
+                            <p class="lead-text">Áp dụng thành thạo kỹ thuật Prompt Engineering nâng cao để khai thác AI. So sánh vô cùng sâu sắc về cơ chế hoạt động giữa các dòng mô hình ngôn ngữ lớn.</p>
+                        </div>
+                        <div class="case-image-container">
+                            <!-- 🖼️ CHÈN ẢNH MINH CHỨNG BÀI TẬP 3 -->
+                            <div class="image-wrapper" data-src="assets/project3.png">
+                                <img class="case-img" src="assets/project3.png" alt="Minh chứng Dự án 3" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                                <div class="image-placeholder" style="display: none;">
+                                    <span class="img-note">Nhấp để xem ảnh minh chứng<br><small>(assets/project3.png)</small></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Notion-style interactive details accordion -->
+                    <div class="case-details-accordion">
+                        
+                        <details>
+                            <summary>🎯 1. Mục tiêu và ý nghĩa</summary>
+                            <div class="details-content">
+                                <p>Làm chủ công nghệ Generative AI, biến AI thành trợ lý đắc lực thông qua kỹ thuật đặt câu hỏi khoa học. Nhận thức rõ ràng cấu trúc hoạt động của mạng neural nhân tạo và cơ chế dự đoán từ tiếp theo của các mô hình Transformer.</p>
+                            </div>
+                        </details>
+
+                        <details>
+                            <summary>🤖 2. Thực hành kỹ thuật Prompt Engineering nâng cao (Chain-of-Thought & Role Prompting)</summary>
+                            <div class="details-content">
+                                <p>Tôi đã áp dụng kỹ thuật viết Prompt cấu trúc cao cấp kết hợp <strong>Đóng vai chuyên gia (Role)</strong>, <strong>Cung cấp bối cảnh (Context)</strong>, và <strong>Suy nghĩ từng bước (Chain-of-Thought)</strong>:</p>
+                                <div class="formula-box">
+                                    <p><strong>[Prompt mẫu tôi đã viết]:</strong></p>
+                                    <p><em>"Bạn là một giảng viên cao cấp chuyên ngành Khoa học Máy tính. Hãy giải thích cơ chế hoạt động của thuật toán sắp xếp nhanh (Quick Sort) cho sinh viên năm nhất. Yêu cầu: Sử dụng ẩn dụ thực tế để giải thích, sau đó trình bày mã giả (pseudocode). Hãy suy nghĩ từng bước một (Let's think step by step) để đưa ra câu trả lời logic nhất."</em></p>
+                                </div>
+                                <p>Kết quả nhận về từ Prompt này chi tiết, có cấu trúc sư phạm rõ ràng và hoàn toàn vượt trội so với các câu lệnh ngắn thông thường.</p>
+                            </div>
+                        </details>
+
+                        <details>
+                            <summary>📊 3. Bảng so sánh sâu sắc về cơ chế hoạt động của các AI hàng đầu</summary>
+                            <div class="details-content">
+                                <p>Để hiểu rõ các công cụ hỗ trợ học tập, tôi thực hiện nghiên cứu so sánh cơ chế và giới hạn của các dòng AI phổ biến hiện nay:</p>
+                                <table class="custom-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Tiêu chí so sánh</th>
+                                            <th>ChatGPT (GPT-4o)</th>
+                                            <th>Claude (Sonnet 3.5)</th>
+                                            <th>Gemini (Pro/Flash)</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td><strong>Thế mạnh cốt lõi</strong></td>
+                                            <td>Khả năng đa nhiệm cực tốt, viết code nhanh, xử lý dữ liệu bảng mạnh.</td>
+                                            <td>Tư duy văn chương tự nhiên, viết báo cáo mượt, giải thích thuật toán sâu.</td>
+                                            <td>Tích hợp sâu hệ sinh thái Google, tìm kiếm thông tin thời gian thực cực tốt.</td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>Cơ chế tư duy</strong></td>
+                                            <td>Ưu tiên tính logic, cấu trúc câu trả lời mạch lạc rõ ràng.</td>
+                                            <td>Thiên hướng phân tích chi tiết sắc sảo, tính sáng tạo văn phong rất cao.</td>
+                                            <td>Cân bằng tốt giữa khai thác web trực tiếp và xử lý đa phương tiện.</td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>Nhược điểm / Giới hạn</strong></td>
+                                            <td>Có thể gặp hiện tượng ảo tưởng (hallucination) ở các chủ đề quá hẹp.</td>
+                                            <td>Không có khả năng duyệt web trực tiếp sâu bằng Google.</td>
+                                            <td>Câu trả lời đôi khi bị tóm tắt quá mức cần thiết.</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </details>
+                    </div>
+
+                    <div class="project-footer">
+                        <span class="status-done">✓ Đã hoàn thành</span>
+                        <div class="footer-links">
+                            <!-- 📄 NÚT TẢI BÁO CÁO DỰ ÁN 3 -->
+                            <a href="assets/reports/du_an_3.pdf" class="btn-link download-report" download>📄 Tải báo cáo (PDF/Word)</a>
+                            <span class="link-separator">|</span>
+                            <a href="#" class="btn-link view-evidence">Xem minh chứng →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 📁 Dự án 4 -->
+            <div class="project-case" id="bt4">
+                <div class="case-header reveal">
+                    <div class="case-header-left">
+                        <span class="case-icon-box">🤝</span>
+                        <div class="case-title-area">
+                            <span class="proj-badge badge-yellow">Nhiệm vụ 4: Hợp tác trực tuyến</span>
+                            <h2>Dự án 4: Giao tiếp và hợp tác trong môi trường số</h2>
+                        </div>
+                    </div>
+                    <div class="status-done">✓ Đã hoàn thành</div>
+                </div>
+                
+                <div class="case-body reveal">
+                    <div class="case-intro-row">
+                        <div class="case-summary-text">
+                            <p class="lead-text">Tích hợp các tính năng nâng cao trong công cụ quản lý dự án trực tuyến. Thiết lập quy trình tối ưu hóa phối hợp và sơ đồ phân nhiệm sắc nét.</p>
+                        </div>
+                        <div class="case-image-container">
+                            <!-- 🖼️ CHÈN ẢNH MINH CHỨNG BÀI TẬP 4 -->
+                            <div class="image-wrapper" data-src="assets/project4.png">
+                                <img class="case-img" src="assets/project4.png" alt="Minh chứng Dự án 4" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                                <div class="image-placeholder" style="display: none;">
+                                    <span class="img-note">Nhấp để xem ảnh minh chứng<br><small>(assets/project4.png)</small></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Notion-style interactive details accordion -->
+                    <div class="case-details-accordion">
+                        
+                        <details>
+                            <summary>🎯 1. Mục tiêu và ý nghĩa</summary>
+                            <div class="details-content">
+                                <p>Sử dụng các công cụ đám mây để xóa nhòa khoảng cách địa lý khi làm việc nhóm từ xa. Thiết lập hệ thống quản trị dự án tự động hóa, theo dõi sát sao tiến độ công việc và hạn chế tối đa rủi ro chậm trễ deadline.</p>
+                            </div>
+                        </details>
+
+                        <details>
+                            <summary>📋 2. Quy trình tối ưu hóa làm việc nhóm & Tự động hóa Trello (Butler Rules)</summary>
+                            <div class="details-content">
+                                <p>Thay vì chỉ kéo thả thẻ Trello thủ công, nhóm chúng tôi áp dụng 3 quy trình tối ưu nâng cao:</p>
+                                <p><strong>1. Kanban phân luồng (Swimlanes):</strong> Phân tách rõ ràng các luồng công việc: *Cần làm (To Do)*, *Đang làm (In Progress)*, *Chờ duyệt (Review)*, và *Đã xong (Done)*.</p>
+                                <p><strong>2. Thiết lập Tự động hóa Butler Rules:</strong> Cấu hình tự động gửi email nhắc nhở cho thành viên khi thẻ công việc cận kề hạn chót 24h, và tự động chuyển thẻ sang cột "Done" khi có đính kèm file sản phẩm.</p>
+                                <p><strong>3. Đồng bộ đám mây:</strong> Đồng bộ lịch Google Calendar và tệp Google Drive trực tiếp trên thẻ công việc để tối ưu hóa khả năng truy xuất.</p>
+                            </div>
+                        </details>
+
+                        <details>
+                            <summary>📊 3. Sơ đồ ma trận trách nhiệm RACI của nhóm học tập</summary>
+                            <div class="details-content">
+                                <p>Để tránh đùn đẩy trách nhiệm và phân chia công việc minh bạch, tôi thiết kế ma trận trách nhiệm RACI cho nhóm:</p>
+                                <table class="custom-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Đầu việc / Nhiệm vụ</th>
+                                            <th>Nguyễn Tiến Minh (Tôi)</th>
+                                            <th>Thành viên nhóm B</th>
+                                            <th>Thành viên nhóm C</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td><strong>1. Lên kịch bản & Nội dung chính</strong></td>
+                                            <td class="raci-a">A (Chịu trách nhiệm chính)</td>
+                                            <td class="raci-r">R (Thực hiện trực tiếp)</td>
+                                            <td class="raci-c">C (Tham vấn ý kiến)</td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>2. Thiết kế Infographic trên Canva</strong></td>
+                                            <td class="raci-r">R (Thực hiện trực tiếp)</td>
+                                            <td class="raci-a">A (Duyệt chất lượng)</td>
+                                            <td class="raci-i">I (Nhận thông tin)</td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>3. Quay và dựng Video CapCut</strong></td>
+                                            <td class="raci-c">C (Tham vấn ý kiến)</td>
+                                            <td class="raci-r">R (Thực hiện trực tiếp)</td>
+                                            <td class="raci-a">A (Duyệt chất lượng)</td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>4. Kiểm tra trích dẫn APA & Đạo văn</strong></td>
+                                            <td class="raci-r">R (Thực hiện trực tiếp)</td>
+                                            <td class="raci-c">C (Tham vấn ý kiến)</td>
+                                            <td class="raci-r">R (Thực hiện trực tiếp)</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                                <p class="caption-text"><em>*Chú thích: R (Responsible - Người thực hiện), A (Accountable - Người chịu trách nhiệm phê duyệt), C (Consulted - Người được tham vấn), I (Informed - Người nhận thông tin báo cáo).</em></p>
+                            </div>
+                        </details>
+                    </div>
+
+                    <div class="project-footer">
+                        <span class="status-done">✓ Đã hoàn thành</span>
+                        <div class="footer-links">
+                            <!-- 📄 NÚT TẢI BÁO CÁO DỰ ÁN 4 -->
+                            <a href="assets/reports/du_an_4.docx" class="btn-link download-report" download>📄 Tải báo cáo (PDF/Word)</a>
+                            <span class="link-separator">|</span>
+                            <a href="#" class="btn-link view-evidence">Xem minh chứng →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 📁 Dự án 5 -->
+            <div class="project-case" id="bt5">
+                <div class="case-header reveal">
+                    <div class="case-header-left">
+                        <span class="case-icon-box">🎨</span>
+                        <div class="case-title-area">
+                            <span class="proj-badge badge-pink">Nhiệm vụ 5: Sáng tạo nội dung với AI</span>
+                            <h2>Dự án 5: Sáng tạo nội dung số</h2>
+                        </div>
+                    </div>
+                    <div class="status-done">✓ Đã hoàn thành</div>
+                </div>
+                
+                <div class="case-body reveal">
+                    <div class="case-intro-row">
+                        <div class="case-summary-text">
+                            <p class="lead-text">Sử dụng quy trình sáng tạo đa phương tiện chuyên nghiệp. Ứng dụng tối đa năng lực của Canva AI và CapCut để tạo ra các sản phẩm truyền thông học tập đột phá.</p>
+                        </div>
+                        <div class="case-image-container">
+                            <!-- 🖼️ CHÈN ẢNH MINH CHỨNG BÀI TẬP 5 -->
+                            <div class="image-wrapper" data-src="assets/project5.png">
+                                <img class="case-img" src="assets/project5.png" alt="Minh chứng Dự án 5" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                                <div class="image-placeholder" style="display: none;">
+                                    <span class="img-note">Nhấp để xem ảnh minh chứng<br><small>(assets/project5.png)</small></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Notion-style interactive details accordion -->
+                    <div class="case-details-accordion">
+                        
+                        <details>
+                            <summary>🎯 1. Mục tiêu và ý nghĩa</summary>
+                            <div class="details-content">
+                                <p>Nâng cao năng lực tư duy thẩm mỹ và truyền thông hình ảnh trực quan. Chuyển hóa các bài học lý thuyết khô khan thành các ấn phẩm số sinh động, dễ tiếp cận và kích thích sự tương tác của người xem trên các nền tảng mạng xã hội giáo dục.</p>
+                            </div>
+                        </details>
+
+                        <details>
+                            <summary>🎞️ 2. Quy trình 4 bước sản xuất nội dung số chuyên nghiệp của tôi</summary>
+                            <div class="details-content">
+                                <div class="pipeline-flow">
+                                    <div class="pipeline-step">
+                                        <div class="step-num">1</div>
+                                        <h5>Lên ý tưởng kịch bản</h5>
+                                        <p>Sử dụng Claude AI hỗ trợ phác thảo phân cảnh (Storyboard) và biên soạn lời thoại thuyết minh chi tiết.</p>
+                                    </div>
+                                    <div class="pipeline-step">
+                                        <div class="step-num">2</div>
+                                        <h5>Thiết kế đồ họa Canva</h5>
+                                        <p>Thiết kế Infographic. Sử dụng công cụ "Magic Switch" tự động chuyển đổi bố cục tài liệu tối ưu.</p>
+                                    </div>
+                                    <div class="pipeline-step">
+                                        <div class="step-num">3</div>
+                                        <h5>Biên tập Video CapCut</h5>
+                                        <p>Dựng phim, ứng dụng chức năng tạo phụ đề tự động (Auto Caption) bằng giọng nói AI ấm áp.</p>
+                                    </div>
+                                    <div class="pipeline-step">
+                                        <div class="step-num">4</div>
+                                        <h5>Xuất bản & Kiểm định</h5>
+                                        <p>Xuất video chuẩn chất lượng Full HD 1080p, kiểm tra hiển thị đồng bộ trên máy tính và điện thoại di động.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </details>
+
+                        <details>
+                            <summary>🛠️ 3. Danh mục công cụ & Tính năng AI tôi đã làm chủ</summary>
+                            <div class="details-content">
+                                <ul>
+                                    <li><strong>Canva Magic Write:</strong> Hỗ trợ viết lại các tiêu đề phụ ngắn gọn, thu hút hơn.</li>
+                                    <li><strong>Canva Magic Edit:</strong> Tách nền ảnh vật thể phần cứng máy tính chỉ trong 1 click, giúp slide gọn gàng, đồng bộ.</li>
+                                    <li><strong>CapCut Text-to-Speech:</strong> Sử dụng giọng đọc nhân tạo tiếng Việt tự nhiên để lồng tiếng cho video mà không cần micro chuyên dụng.</li>
+                                    <li><strong>CapCut Smart Templates:</strong> Ứng dụng các bộ lọc màu phim điện ảnh tinh tế giúp sản phẩm có tính thẩm mỹ vượt trội.</li>
+                                </ul>
+                            </div>
+                        </details>
+                    </div>
+
+                    <div class="project-footer">
+                        <span class="status-done">✓ Đã hoàn thành</span>
+                        <div class="footer-links">
+                            <!-- 📄 NÚT TẢI BÁO CÁO DỰ ÁN 5 -->
+                            <a href="assets/reports/du_an_5.pdf" class="btn-link download-report" download>📄 Tải báo cáo (PDF/Word)</a>
+                            <span class="link-separator">|</span>
+                            <a href="#" class="btn-link view-evidence">Xem minh chứng →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 📁 Dự án 6 -->
+            <div class="project-case" id="bt6">
+                <div class="case-header reveal">
+                    <div class="case-header-left">
+                        <span class="case-icon-box">🛡️</span>
+                        <div class="case-title-area">
+                            <span class="proj-badge badge-red">Nhiệm vụ 6: AI có trách nhiệm</span>
+                            <h2>Dự án 6: An toàn và liêm chính học thuật trong môi trường số</h2>
+                        </div>
+                    </div>
+                    <div class="status-done">✓ Đã hoàn thành</div>
+                </div>
+                
+                <div class="case-body reveal">
+                    <div class="case-intro-row">
+                        <div class="case-summary-text">
+                            <p class="lead-text">Xây dựng bộ nguyên tắc đạo đức AI chi tiết với tư duy phản biện cao. Đề xuất các giải pháp bảo mật và trích dẫn chuẩn mực quốc tế.</p>
+                        </div>
+                        <div class="case-image-container">
+                            <!-- 🖼️ CHÈN ẢNH MINH CHỨNG BÀI TẬP 6 -->
+                            <div class="image-wrapper" data-src="assets/project6.png">
+                                <img class="case-img" src="assets/project6.png" alt="Minh chứng Dự án 6" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                                <div class="image-placeholder" style="display: none;">
+                                    <span class="img-note">Nhấp để xem ảnh minh chứng<br><small>(assets/project6.png)</small></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Notion-style interactive details accordion -->
+                    <div class="case-details-accordion">
+                        
+                        <details>
+                            <summary>🎯 1. Mục tiêu và ý nghĩa</summary>
+                            <div class="details-content">
+                                <p>Hiểu rõ tầm quan trọng của tôn trọng bản quyền sở hữu trí tuệ học thuật trong kỷ nguyên số. Xây dựng thói quen nghiên cứu khoa học liêm chính, minh bạch hóa việc sử dụng các trợ lý AI và bảo vệ an toàn danh tính số của bản thân trước các nguy cơ tấn công mạng.</p>
+                            </div>
+                        </details>
+
+                        <details>
+                            <summary>📜 2. Bộ Quy tắc Đạo đức AI cá nhân (7 Nguyên tắc cốt lõi)</summary>
+                            <div class="details-content">
+                                <p>Tôi nghiêm túc xây dựng và thực hành Bộ Quy tắc ứng dụng AI có trách nhiệm gồm 7 điều cốt lõi sau:</p>
+                                <ol class="charter-list">
+                                    <li><strong>Minh bạch tuyệt đối (Transparency):</strong> Công khai chi tiết mọi phần nội dung có sự trợ giúp của AI trong báo cáo (ví dụ: dùng AI để sửa ngữ pháp, viết mã giả hay lên ý tưởng).</li>
+                                    <li><strong>Tôn trọng bản quyền tác giả:</strong> Luôn thực hiện trích dẫn nguồn gốc tài liệu tham khảo theo chuẩn APA 7th Edition đối với mọi ý tưởng trích lọc từ sách, báo hay website.</li>
+                                    <li><strong>Không đạo văn (Anti-Plagiarism):</strong> Sử dụng AI để làm giàu thêm tư duy cá nhân, không copy-paste nguyên văn văn bản tạo ra bởi AI thành bài làm của mình.</li>
+                                    <li><strong>Kiểm chứng tính đúng đắn (Fact-Checking):</strong> Luôn đối chiếu kiểm tra chéo các thông tin lịch sử hoặc khoa học do AI cung cấp với các tài liệu chính thống để tránh lỗi ảo tưởng thông tin của AI.</li>
+                                    <li><strong>Bảo mật thông tin riêng tư:</strong> Không bao giờ tải lên các dữ liệu mật cá nhân, thông tin tài khoản hay các bài viết học tập chưa công bố lên các máy chủ AI công cộng.</li>
+                                    <li><strong>Cam kết vì lợi ích cộng đồng:</strong> Chỉ sử dụng AI để sáng tạo các nội dung tích cực, giàu giá trị giáo dục, không dùng AI để tạo tin giả, bôi nhọ hay lừa đảo trực tuyến.</li>
+                                    <li><strong>Tự chủ tư duy học tập:</strong> Giữ AI ở vai trò người trợ lý tham vấn, luôn tự ra quyết định và chịu trách nhiệm cao nhất đối với toàn bộ kết quả sản phẩm học tập của mình.</li>
+                                </ol>
+                            </div>
+                        </details>
+
+                        <details>
+                            <summary>🔒 3. Giải pháp bảo mật tài khoản & Thực hành trích dẫn khoa học APA</summary>
+                            <div class="details-content">
+                                <p><strong>1. Trích dẫn chuẩn khoa học APA với Zotero:</strong> Toàn bộ danh mục tài liệu tham khảo được tôi chuẩn hóa thông qua phần mềm Zotero giúp tự động hóa và đảm bảo tính chính xác tuyệt đối của định dạng APA 7th.</p>
+                                <p><strong>2. Cấu hình bảo mật danh tính số cá nhân:</strong> Kích hoạt tính năng bảo mật hai lớp (2FA - Two Factor Authentication) thông qua ứng dụng Google Authenticator cho tất cả các tài khoản học tập và thư điện tử, thiết lập mật khẩu mạnh chứa ký tự đặc biệt giúp ngăn chặn 99.9% nguy cơ bị chiếm quyền tài khoản.</p>
+                            </div>
+                        </details>
+                    </div>
+
+                    <div class="project-footer">
+                        <span class="status-done">✓ Đã hoàn thành</span>
+                        <div class="footer-links">
+                            <!-- 📄 NÚT TẢI BÁO CÁO DỰ ÁN 6 -->
+                            <a href="assets/reports/du_an_6.pdf" class="btn-link download-report" download>📄 Tải báo cáo (PDF/Word)</a>
+                            <span class="link-separator">|</span>
+                            <a href="#" class="btn-link view-evidence">Xem minh chứng →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 📝 Trang Tổng Kết -->
+    <section class="section-container" id="reflection">
+        <div class="section-header reveal">
+            <span class="section-subtitle">Tự đánh giá</span>
+            <h2 class="section-title">Tổng Kết & Cảm Nhận Bản Thân</h2>
+            <p class="section-desc">Phân tích sâu sắc sự trưởng thành của bản thân và tầm nhìn áp dụng các kỹ năng số thực tiễn trong tương lai nghề nghiệp.</p>
+            <div class="divider"></div>
+        </div>
+
+        <div class="reflection-grid">
+            <!-- Card 1: Sự Trưởng Thành Bản Thân -->
+            <div class="reflection-card reveal">
+                <div class="card-icon">🧠</div>
+                <h3>Sự trưởng thành bản thân</h3>
+                <p>Khởi đầu từ một sinh viên có phần bỡ ngỡ trước việc tổ chức tài liệu và thiết kế, hành trình vượt qua 6 nhiệm vụ đã giúp tôi nâng cao đáng kể **Tư duy kỹ thuật số (Digital Literacy)**. Tôi đã biến đổi từ việc tiếp thu thông tin thụ động sang tư duy phản biện sắc sảo, tự tin tổ chức dữ liệu một cách logic và khoa học vượt bậc.</p>
+            </div>
+
+            <!-- Card 2: Giá Trị Từ Môn Học -->
+            <div class="reflection-card reveal">
+                <div class="card-icon">🌟</div>
+                <h3>Những bài học đắt giá nhất</h3>
+                <p>Môn học đã trao cho tôi những công cụ tư duy sắc bén: phương pháp tìm kiếm CRAAP để chọn lọc tri thức chất lượng cao, nghệ thuật viết prompt để cộng tác thông minh với AI, và quy tắc tôn trọng bản quyền sở hữu trí tuệ. Đây là những kỹ năng nền tảng vững chắc giúp tôi tự học suốt đời.</p>
+            </div>
+
+            <!-- Card 3: Ứng Dụng Trong Tương Lai -->
+            <div class="reflection-card reveal">
+                <div class="card-icon">🚀</div>
+                <h3>Ứng dụng thực tiễn tương lai</h3>
+                <p>Trong chặng đường học thuật và nghề nghiệp tiếp theo, tôi sẽ áp dụng các kỹ năng quản trị dự án số (Trello) để tổ chức công việc khoa học. Đồng thời, tôi cam kết sẽ là một công dân số có trách nhiệm, ứng dụng Generative AI sáng tạo nhưng luôn tôn trọng liêm chính học thuật và bảo vệ an toàn thông tin cá nhân.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 🏷️ Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Nguyễn Tiến Minh. Được thiết kế thủ công bằng trái tim và tinh thần học tập sinh viên.</p>
+        <p class="footer-sub text-muted">Môn học: Nhập môn Công nghệ số và Ứng dụng trí tuệ nhân tạo | Trường Đại học Công nghệ, Đại học Quốc gia Hà Nội</p>
+    </footer>
+
+    <!-- 🖼️ Image Lightbox Viewer Modal -->
+    <div class="lightbox" id="lightbox-modal">
+        <span class="lightbox-close" id="lightbox-close">&times;</span>
+        <div class="lightbox-content-wrapper">
+            <img class="lightbox-img" id="lightbox-img" src="" alt="Minh chứng phóng to">
+            <p class="lightbox-caption" id="lightbox-caption"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
